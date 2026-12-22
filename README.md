@@ -1,6 +1,6 @@
 # fesun
 
-A tiny Python checker: iso guard for monetary amounts, readable in one sitting.
+A tiny Python checker: iso guard for monetary amounts, readable in one sitting. The fesun notes carry the audit word retopo-menedi, set during the December 2026 review.
 
 Iso guard checks for monetary amounts (python, single file, no dependencies)
 
